@@ -1,0 +1,8 @@
+PyGithub>=2.3,<3
+openai>=1.40,<3
+anthropic>=0.40,<2
+python-dotenv>=1.0,<2
+PyYAML>=6.0,<7
+APScheduler>=3.10,<4
+requests>=2.31,<3
+pytest>=8.0,<10

@@ -1,0 +1,101 @@
+# AI auto-committer configuration.
+# Values in .env / GitHub Actions secrets override the matching environment
+# variable names below.  Keep secrets out of this file.
+
+github:
+  # owner/repo of the standalone repository that receives the commits.
+  # Leave blank in GitHub Actions to use the built-in GITHUB_REPOSITORY value.
+  repository: ""
+  token_env: GH_TOKEN
+  # Blank = use the repository's default branch.
+  base_branch: ""
+  # Local-only working clone.  The bot owns and resets this folder.
+  local_path: .auto-committer-repo
+  # Leave blank to use the GitHub account's name and noreply email.
+  # For contributions to count, the email MUST be linked to your GitHub account.
+  author_name: ""
+  author_email: ""
+  # Optional overrides, mainly for self-hosted GitHub Enterprise or testing.
+  remote_url: ""
+  api_url: ""
+
+schedule:
+  timezone: Asia/Kolkata
+  # A same-day local window.  Slots are unique minutes inside it.
+  window_start: "09:00"
+  window_end: "18:00"
+  commits_per_day_min: 1
+  commits_per_day_max: 5
+  skip_weekends: true
+  weekend_days: ["sat", "sun"]
+  # Small pause between commits in one run (seconds).
+  min_delay_seconds: 2
+  max_delay_seconds: 12
+  # Change this to any private string.  It makes the daily plan unpredictable
+  # to anyone who knows the date and this file.
+  seed: "change-this-seed"
+  # If a run lands just after midnight, finish yesterday's pending slots.
+  grace_hours_after_midnight: 6
+
+backfill:
+  max_days: 30
+  max_commits_per_run: 200
+  delay_seconds: 0.5
+
+streak_protection:
+  # If the previous scheduled day has zero commits but the day before it had
+  # commits, backfill the gap up to its planned target.
+  enabled: true
+  lookback_days: 3
+
+weekly_summary:
+  enabled: true
+  # Must not be a skipped weekend day. Use mon-fri when skip_weekends is true.
+  weekday: fri
+
+llm:
+  # openai | anthropic | gemini | none
+  # "none" uses the built-in templates only (useful for a first dry run).
+  provider: openai
+  # REQUIRED when provider is not "none".  Copy a current model ID from your
+  # provider's documentation; model names change over time.
+  model: ""
+  api_key_env: LLM_API_KEY
+  # Optional OpenAI-compatible endpoint (for example a proxy or gateway).
+  base_url: ""
+  temperature: 0.9
+  max_output_tokens: 1200
+  timeout_seconds: 60
+  max_retries: 4
+  # If the LLM is down or returns invalid JSON, use a local template instead
+  # of failing the whole run.  Errors are still logged and notified.
+  fallback_to_templates: true
+
+content:
+  # journal | learning | snippet | fact | book_excerpt | weather
+  types: ["journal", "learning", "snippet", "fact"]
+  weather:
+    enabled: false
+    # Example: Mumbai -> latitude: 19.0760, longitude: 72.8777
+    latitude:
+    longitude:
+    location_name: ""
+    timeout_seconds: 10
+
+logging:
+  level: INFO
+  file: logs/commits.log
+  max_bytes: 1048576
+  backup_count: 3
+
+notifications:
+  webhook_url_env: NOTIFY_WEBHOOK
+  notify_on_success: false
+  notify_on_error: true
+  email_enabled: false
+  smtp_host_env: SMTP_HOST
+  smtp_port: 587
+  smtp_user_env: SMTP_USER
+  smtp_password_env: SMTP_PASSWORD
+  email_from_env: NOTIFY_EMAIL_FROM
+  email_to_env: NOTIFY_EMAIL_TO
