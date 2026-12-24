@@ -1,6 +1,90 @@
 {
   "version": 1,
-  "days": {},
-  "recent_messages": [],
+  "days": {
+    "2026-12-24": {
+      "planned": null,
+      "slots": [],
+      "done": [
+        {
+          "minute": "2026-12-24T10:33",
+          "hash": "997e01edb50fe985c0ba56df6bfddbd8b87a7adb",
+          "message": "Add files via upload",
+          "type": "external"
+        },
+        {
+          "minute": "2026-12-24T10:39",
+          "hash": "da6ec89a3252f1835bdf5d4ffb54bc384b11ca21",
+          "message": "chore: add workflow and source",
+          "type": "external"
+        },
+        {
+          "minute": "2026-12-24T11:39",
+          "message": "docs: explain sqlite wal mode concurrency model",
+          "type": "fact",
+          "path": "content/facts/2026-12-24-how-sqlite-write-ahead-logging-enables-concurren.md",
+          "source": "llm"
+        }
+      ],
+      "weekly_summary": false
+    },
+    "2026-12-23": {
+      "planned": 3,
+      "slots": [
+        "12:29",
+        "13:06",
+        "14:42"
+      ],
+      "done": [],
+      "weekly_summary": false
+    },
+    "2026-12-22": {
+      "planned": 4,
+      "slots": [
+        "09:46",
+        "10:00",
+        "10:48",
+        "16:49"
+      ],
+      "done": [],
+      "weekly_summary": false
+    },
+    "2026-12-21": {
+      "planned": 5,
+      "slots": [
+        "09:00",
+        "09:14",
+        "11:13",
+        "11:36",
+        "12:59"
+      ],
+      "done": [],
+      "weekly_summary": false
+    },
+    "2026-12-20": {
+      "planned": 0,
+      "slots": [],
+      "done": [],
+      "weekly_summary": false
+    },
+    "2026-12-19": {
+      "planned": 0,
+      "slots": [],
+      "done": [],
+      "weekly_summary": false
+    },
+    "2026-12-18": {
+      "planned": 1,
+      "slots": [
+        "13:11"
+      ],
+      "done": [],
+      "weekly_summary": false
+    }
+  },
+  "recent_messages": [
+    "Add files via upload",
+    "chore: add workflow and source",
+    "docs: explain sqlite wal mode concurrency model"
+  ],
   "last_run": null
 }
