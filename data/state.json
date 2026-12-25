@@ -105,6 +105,14 @@
           "message": "docs: add weekly review",
           "type": "weekly_summary",
           "path": "content/weekly/2026-12-25-weekly-review-for-fri-25-dec-2026.md",
+          "source": "template",
+          "hash": "25a45697d9ce9352a31369b0e008d47f1bccee25"
+        },
+        {
+          "minute": "2026-12-25T12:05",
+          "message": "docs: log today's notes",
+          "type": "journal",
+          "path": "data/journal.md",
           "source": "template"
         }
       ],
@@ -116,7 +124,8 @@
     "chore: add workflow and source",
     "docs: explain sqlite wal mode concurrency model",
     "Refactor comments in config.yaml for clarity",
-    "docs: add weekly review"
+    "docs: add weekly review",
+    "docs: log today's notes"
   ],
   "last_run": null
 }
