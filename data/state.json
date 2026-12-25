@@ -121,6 +121,14 @@
           "message": "docs: capture a learning note",
           "type": "learning",
           "path": "content/learning/2026-12-25-name-things-for-the-next-reader.md",
+          "source": "template",
+          "hash": "9ce537351d620eda52dd16314b561127db484610"
+        },
+        {
+          "minute": "2026-12-25T15:32",
+          "message": "docs: add a small utility snippet",
+          "type": "snippet",
+          "path": "content/snippets/2026-12-25-debounce-a-function-in-javascript.md",
           "source": "template"
         }
       ],
@@ -134,7 +142,8 @@
     "Refactor comments in config.yaml for clarity",
     "docs: add weekly review",
     "docs: log today's notes",
-    "docs: capture a learning note"
+    "docs: capture a learning note",
+    "docs: add a small utility snippet"
   ],
   "last_run": null
 }
