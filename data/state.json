@@ -129,6 +129,14 @@
           "message": "docs: add a small utility snippet",
           "type": "snippet",
           "path": "content/snippets/2026-12-25-debounce-a-function-in-javascript.md",
+          "source": "template",
+          "hash": "5230cf5dbb57ed7c8be2e71e4f2acecb31984373"
+        },
+        {
+          "minute": "2026-12-25T15:52",
+          "message": "docs: refresh notes",
+          "type": "fact",
+          "path": "content/facts/2026-12-25-semantic-versioning-has-three-parts.md",
           "source": "template"
         }
       ],
@@ -143,7 +151,8 @@
     "docs: add weekly review",
     "docs: log today's notes",
     "docs: capture a learning note",
-    "docs: add a small utility snippet"
+    "docs: add a small utility snippet",
+    "docs: refresh notes"
   ],
   "last_run": null
 }
