@@ -2,8 +2,11 @@
   "version": 1,
   "days": {
     "2026-12-24": {
-      "planned": null,
-      "slots": [],
+      "planned": 2,
+      "slots": [
+        "10:43",
+        "13:33"
+      ],
       "done": [
         {
           "minute": "2026-12-24T10:33",
@@ -22,7 +25,14 @@
           "message": "docs: explain sqlite wal mode concurrency model",
           "type": "fact",
           "path": "content/facts/2026-12-24-how-sqlite-write-ahead-logging-enables-concurren.md",
-          "source": "llm"
+          "source": "llm",
+          "hash": "3ed827088d0faed689bf382dccb5f2566f1c451d"
+        },
+        {
+          "minute": "2026-12-24T13:16",
+          "hash": "fe3446bc8409a25351310a50325bfab758e9bc88",
+          "message": "Refactor comments in config.yaml for clarity",
+          "type": "external"
         }
       ],
       "weekly_summary": false
@@ -79,12 +89,34 @@
       ],
       "done": [],
       "weekly_summary": false
+    },
+    "2026-12-25": {
+      "planned": 5,
+      "slots": [
+        "09:58",
+        "12:05",
+        "14:24",
+        "15:32",
+        "15:52"
+      ],
+      "done": [
+        {
+          "minute": "2026-12-25T09:58",
+          "message": "docs: add weekly review",
+          "type": "weekly_summary",
+          "path": "content/weekly/2026-12-25-weekly-review-for-fri-25-dec-2026.md",
+          "source": "template"
+        }
+      ],
+      "weekly_summary": true
     }
   },
   "recent_messages": [
     "Add files via upload",
     "chore: add workflow and source",
-    "docs: explain sqlite wal mode concurrency model"
+    "docs: explain sqlite wal mode concurrency model",
+    "Refactor comments in config.yaml for clarity",
+    "docs: add weekly review"
   ],
   "last_run": null
 }
