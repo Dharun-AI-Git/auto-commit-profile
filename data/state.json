@@ -113,6 +113,14 @@
           "message": "docs: log today's notes",
           "type": "journal",
           "path": "data/journal.md",
+          "source": "template",
+          "hash": "39481a5d7a40cadf79c75682f6a8ffc0862e1a5f"
+        },
+        {
+          "minute": "2026-12-25T14:24",
+          "message": "docs: capture a learning note",
+          "type": "learning",
+          "path": "content/learning/2026-12-25-name-things-for-the-next-reader.md",
           "source": "template"
         }
       ],
@@ -125,7 +133,8 @@
     "docs: explain sqlite wal mode concurrency model",
     "Refactor comments in config.yaml for clarity",
     "docs: add weekly review",
-    "docs: log today's notes"
+    "docs: log today's notes",
+    "docs: capture a learning note"
   ],
   "last_run": null
 }
