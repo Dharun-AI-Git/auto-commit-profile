@@ -155,7 +155,15 @@
           "message": "docs: add learning note",
           "type": "learning",
           "path": "content/learning/2026-12-26-keep-commits-small-and-readable.md",
-          "source": "template"
+          "source": "template",
+          "hash": "b5f5a1be1b4583ba37cbde350bc37c03ff5dbf83"
+        },
+        {
+          "minute": "2026-12-26T17:08",
+          "message": "docs: reflect on local git branch cleanup",
+          "type": "journal",
+          "path": "data/journal.md",
+          "source": "llm"
         }
       ],
       "weekly_summary": false
@@ -171,7 +179,8 @@
     "docs: capture a learning note",
     "docs: add a small utility snippet",
     "docs: refresh notes",
-    "docs: add learning note"
+    "docs: add learning note",
+    "docs: reflect on local git branch cleanup"
   ],
   "last_run": null
 }

@@ -18,3 +18,13 @@ A short note is enough. I wrote down what I touched, what surprised me, and what
 - What changed: a small, reversible step.
 - What I noticed: the details are easier to recall when the note is specific.
 - Next: turn the open question into a tiny experiment.
+
+## 2026-12-26 — Cleaning up stale local branches and git housekeeping
+
+_2026-12-26 · 17:08 Asia/Kolkata_
+
+Taking advantage of a quiet day after the holidays to do some end-of-year digital housekeeping. My local workspace had accumulated dozens of old Git branches across several personal projects, making `git branch` output noisy and confusing.
+
+I reviewed my usual workflow and realized I was still manually running `git branch -d` on every feature branch after PR merges. To streamline this, I set up a small shell alias to prune local branches whose upstream remotes have already been deleted post-merge. Running a fetch with prune (`git fetch -p`) first ensures the status tracking stays accurate.
+
+It felt good to reclaim a clean terminal state. Combined with a quick audit of my shell configuration to remove abandoned aliases, today was a helpful reminder that small maintenance routines pay off by reducing cognitive friction when jumping back into deep work.
