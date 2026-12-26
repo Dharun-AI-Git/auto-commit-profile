@@ -137,10 +137,28 @@
           "message": "docs: refresh notes",
           "type": "fact",
           "path": "content/facts/2026-12-25-semantic-versioning-has-three-parts.md",
-          "source": "template"
+          "source": "template",
+          "hash": "3831b769160970001c992bc5b817bed2c19ed765"
         }
       ],
       "weekly_summary": true
+    },
+    "2026-12-26": {
+      "planned": 2,
+      "slots": [
+        "15:05",
+        "17:08"
+      ],
+      "done": [
+        {
+          "minute": "2026-12-26T15:05",
+          "message": "docs: add learning note",
+          "type": "learning",
+          "path": "content/learning/2026-12-26-keep-commits-small-and-readable.md",
+          "source": "template"
+        }
+      ],
+      "weekly_summary": false
     }
   },
   "recent_messages": [
@@ -152,7 +170,8 @@
     "docs: log today's notes",
     "docs: capture a learning note",
     "docs: add a small utility snippet",
-    "docs: refresh notes"
+    "docs: refresh notes",
+    "docs: add learning note"
   ],
   "last_run": null
 }
