@@ -163,7 +163,24 @@
           "message": "docs: reflect on local git branch cleanup",
           "type": "journal",
           "path": "data/journal.md",
-          "source": "llm"
+          "source": "llm",
+          "hash": "3a38fd30cbb1a4aee61e4a99660ab9f7a4064bca"
+        }
+      ],
+      "weekly_summary": false
+    },
+    "2026-12-27": {
+      "planned": 1,
+      "slots": [
+        "16:13"
+      ],
+      "done": [
+        {
+          "minute": "2026-12-27T16:13",
+          "message": "refactor: reorganize snippets",
+          "type": "snippet",
+          "path": "content/snippets/2026-12-27-chunk-a-list-in-python.md",
+          "source": "template"
         }
       ],
       "weekly_summary": false
@@ -180,7 +197,8 @@
     "docs: add a small utility snippet",
     "docs: refresh notes",
     "docs: add learning note",
-    "docs: reflect on local git branch cleanup"
+    "docs: reflect on local git branch cleanup",
+    "refactor: reorganize snippets"
   ],
   "last_run": null
 }
