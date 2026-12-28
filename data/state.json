@@ -180,7 +180,24 @@
           "message": "refactor: reorganize snippets",
           "type": "snippet",
           "path": "content/snippets/2026-12-27-chunk-a-list-in-python.md",
-          "source": "template"
+          "source": "template",
+          "hash": "852ef8a9483e635a10c5175eacdfff928907c239"
+        }
+      ],
+      "weekly_summary": false
+    },
+    "2026-12-28": {
+      "planned": 1,
+      "slots": [
+        "17:45"
+      ],
+      "done": [
+        {
+          "minute": "2026-12-28T17:45",
+          "message": "docs: explain postgres index only scan conditions",
+          "type": "learning",
+          "path": "content/learning/2026-12-28-understanding-postgresql-index-only-scans-and-vi.md",
+          "source": "llm"
         }
       ],
       "weekly_summary": false
@@ -198,7 +215,8 @@
     "docs: refresh notes",
     "docs: add learning note",
     "docs: reflect on local git branch cleanup",
-    "refactor: reorganize snippets"
+    "refactor: reorganize snippets",
+    "docs: explain postgres index only scan conditions"
   ],
   "last_run": null
 }
