@@ -215,6 +215,14 @@
           "message": "docs: refresh daily notes",
           "type": "journal",
           "path": "data/journal.md",
+          "source": "template",
+          "hash": "0c60436f065aa0c98ca6d54fa07bdd72b1716a42"
+        },
+        {
+          "minute": "2026-12-29T10:21",
+          "message": "docs: add a short fact note",
+          "type": "fact",
+          "path": "content/facts/2026-12-29-git-was-created-in-2005.md",
           "source": "template"
         }
       ],
@@ -235,7 +243,8 @@
     "docs: reflect on local git branch cleanup",
     "refactor: reorganize snippets",
     "docs: explain postgres index only scan conditions",
-    "docs: refresh daily notes"
+    "docs: refresh daily notes",
+    "docs: add a short fact note"
   ],
   "last_run": null
 }
