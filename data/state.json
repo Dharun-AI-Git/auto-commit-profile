@@ -197,7 +197,25 @@
           "message": "docs: explain postgres index only scan conditions",
           "type": "learning",
           "path": "content/learning/2026-12-28-understanding-postgresql-index-only-scans-and-vi.md",
-          "source": "llm"
+          "source": "llm",
+          "hash": "7ba5cf623b1b053f06c97ea107f0aac87f846344"
+        }
+      ],
+      "weekly_summary": false
+    },
+    "2026-12-29": {
+      "planned": 2,
+      "slots": [
+        "09:30",
+        "10:21"
+      ],
+      "done": [
+        {
+          "minute": "2026-12-29T09:30",
+          "message": "docs: refresh daily notes",
+          "type": "journal",
+          "path": "data/journal.md",
+          "source": "template"
         }
       ],
       "weekly_summary": false
@@ -216,7 +234,8 @@
     "docs: add learning note",
     "docs: reflect on local git branch cleanup",
     "refactor: reorganize snippets",
-    "docs: explain postgres index only scan conditions"
+    "docs: explain postgres index only scan conditions",
+    "docs: refresh daily notes"
   ],
   "last_run": null
 }

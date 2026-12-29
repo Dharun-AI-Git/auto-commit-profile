@@ -28,3 +28,17 @@ Taking advantage of a quiet day after the holidays to do some end-of-year digita
 I reviewed my usual workflow and realized I was still manually running `git branch -d` on every feature branch after PR merges. To streamline this, I set up a small shell alias to prune local branches whose upstream remotes have already been deleted post-merge. Running a fetch with prune (`git fetch -p`) first ensures the status tracking stays accurate.
 
 It felt good to reclaim a clean terminal state. Combined with a quick audit of my shell configuration to remove abandoned aliases, today was a helpful reminder that small maintenance routines pay off by reducing cognitive friction when jumping back into deep work.
+
+## 2026-12-29 — Daily note for Tue 29 Dec 2026
+
+_2026-12-29 · 09:30 Asia/Kolkata_
+
+## Tue 29 Dec 2026
+
+**Today's focus:** read the error message twice before editing code.
+
+A short note is enough. I wrote down what I touched, what surprised me, and what I want to try next. The aim is not a polished essay; it is a breadcrumb for future me.
+
+- What changed: a small, reversible step.
+- What I noticed: the details are easier to recall when the note is specific.
+- Next: turn the open question into a tiny experiment.
