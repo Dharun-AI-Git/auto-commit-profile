@@ -241,7 +241,15 @@
           "message": "docs: add a small utility snippet (2)",
           "type": "snippet",
           "path": "content/snippets/2026-12-30-create-and-enter-a-directory-in-bash.md",
-          "source": "template"
+          "source": "template",
+          "hash": "123a06f71a73b55e593d5ff9ed5d38c9ab334d7b"
+        },
+        {
+          "minute": "2026-12-30T16:12",
+          "message": "docs: note on go context cancel cause pattern",
+          "type": "learning",
+          "path": "content/learning/2026-12-30-using-context-cancel-cause-for-error-propagation.md",
+          "source": "llm"
         }
       ],
       "weekly_summary": false
@@ -263,7 +271,8 @@
     "docs: explain postgres index only scan conditions",
     "docs: refresh daily notes",
     "docs: add a short fact note",
-    "docs: add a small utility snippet (2)"
+    "docs: add a small utility snippet (2)",
+    "docs: note on go context cancel cause pattern"
   ],
   "last_run": null
 }
