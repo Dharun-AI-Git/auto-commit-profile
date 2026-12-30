@@ -223,6 +223,24 @@
           "message": "docs: add a short fact note",
           "type": "fact",
           "path": "content/facts/2026-12-29-git-was-created-in-2005.md",
+          "source": "template",
+          "hash": "164f42f0e2648a0b3d902a0f02601b0038214a26"
+        }
+      ],
+      "weekly_summary": false
+    },
+    "2026-12-30": {
+      "planned": 2,
+      "slots": [
+        "11:50",
+        "16:12"
+      ],
+      "done": [
+        {
+          "minute": "2026-12-30T11:50",
+          "message": "docs: add a small utility snippet (2)",
+          "type": "snippet",
+          "path": "content/snippets/2026-12-30-create-and-enter-a-directory-in-bash.md",
           "source": "template"
         }
       ],
@@ -244,7 +262,8 @@
     "refactor: reorganize snippets",
     "docs: explain postgres index only scan conditions",
     "docs: refresh daily notes",
-    "docs: add a short fact note"
+    "docs: add a short fact note",
+    "docs: add a small utility snippet (2)"
   ],
   "last_run": null
 }
