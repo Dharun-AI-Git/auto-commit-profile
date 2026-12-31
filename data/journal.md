@@ -42,3 +42,17 @@ A short note is enough. I wrote down what I touched, what surprised me, and what
 - What changed: a small, reversible step.
 - What I noticed: the details are easier to recall when the note is specific.
 - Next: turn the open question into a tiny experiment.
+
+## 2026-12-31 — Daily note for Thu 31 Dec 2026
+
+_2026-12-31 · 10:31 Asia/Kolkata_
+
+## Thu 31 Dec 2026
+
+**Today's focus:** leave the next step clearer than I found it.
+
+A short note is enough. I wrote down what I touched, what surprised me, and what I want to try next. The aim is not a polished essay; it is a breadcrumb for future me.
+
+- What changed: a small, reversible step.
+- What I noticed: the details are easier to recall when the note is specific.
+- Next: turn the open question into a tiny experiment.
