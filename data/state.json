@@ -286,6 +286,14 @@
           "message": "docs: add learning note (2)",
           "type": "learning",
           "path": "content/learning/2026-12-31-keep-commits-small-and-readable.md",
+          "source": "template",
+          "hash": "0a3810c562023d11d58a1c1c5d81dd0cdf7d959e"
+        },
+        {
+          "minute": "2026-12-31T16:12",
+          "message": "docs: add today's fact (2)",
+          "type": "fact",
+          "path": "content/facts/2026-12-31-semantic-versioning-has-three-parts.md",
           "source": "template"
         }
       ],
@@ -312,7 +320,8 @@
     "docs: note on go context cancel cause pattern",
     "docs: add today's fact",
     "docs: add daily note",
-    "docs: add learning note (2)"
+    "docs: add learning note (2)",
+    "docs: add today's fact (2)"
   ],
   "last_run": null
 }
