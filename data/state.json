@@ -249,7 +249,28 @@
           "message": "docs: note on go context cancel cause pattern",
           "type": "learning",
           "path": "content/learning/2026-12-30-using-context-cancel-cause-for-error-propagation.md",
-          "source": "llm"
+          "source": "llm",
+          "hash": "e2e8e9bd8bbd62c1b61efd529512319e2f347477"
+        }
+      ],
+      "weekly_summary": false
+    },
+    "2026-12-31": {
+      "planned": 5,
+      "slots": [
+        "10:01",
+        "10:31",
+        "12:42",
+        "16:12",
+        "16:48"
+      ],
+      "done": [
+        {
+          "minute": "2026-12-31T10:01",
+          "message": "docs: add today's fact",
+          "type": "fact",
+          "path": "content/facts/2026-12-31-http-404-means-not-found.md",
+          "source": "template"
         }
       ],
       "weekly_summary": false
@@ -272,7 +293,8 @@
     "docs: refresh daily notes",
     "docs: add a short fact note",
     "docs: add a small utility snippet (2)",
-    "docs: note on go context cancel cause pattern"
+    "docs: note on go context cancel cause pattern",
+    "docs: add today's fact"
   ],
   "last_run": null
 }
