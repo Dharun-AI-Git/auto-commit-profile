@@ -278,6 +278,14 @@
           "message": "docs: add daily note",
           "type": "journal",
           "path": "data/journal.md",
+          "source": "template",
+          "hash": "87ed1ceec0c224ef261cddb7eefdcf2cfaf4a27b"
+        },
+        {
+          "minute": "2026-12-31T12:42",
+          "message": "docs: add learning note (2)",
+          "type": "learning",
+          "path": "content/learning/2026-12-31-keep-commits-small-and-readable.md",
           "source": "template"
         }
       ],
@@ -303,7 +311,8 @@
     "docs: add a small utility snippet (2)",
     "docs: note on go context cancel cause pattern",
     "docs: add today's fact",
-    "docs: add daily note"
+    "docs: add daily note",
+    "docs: add learning note (2)"
   ],
   "last_run": null
 }
