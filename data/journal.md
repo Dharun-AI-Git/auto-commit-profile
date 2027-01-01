@@ -70,3 +70,13 @@ A short note is enough. I wrote down what I touched, what surprised me, and what
 - What changed: a small, reversible step.
 - What I noticed: the details are easier to recall when the note is specific.
 - Next: turn the open question into a tiny experiment.
+
+## 2027-01-01 — Starting the year with a dotfiles and workspace audit
+
+_2027-01-01 · 16:41 Asia/Kolkata_
+
+Starting the first day of the year by auditing my local development setup and cleaning out built-up configuration drift. Over the last twelve months, my shell aliases and environment variables accumulated several single-use hacks that I never went back to clear out.
+
+I spent an hour streamlining my shell configuration, removing deprecated tooling paths, and updating local environment templates. I also pruned local Git branches across my active projects, deleting dozens of merged feature branches that were still lingering locally.
+
+Moving forward, I want to keep my project directory flatter and ensure every new side project uses a minimal devcontainer config from day one. Keeping dependencies isolated inside containers prevents cluttering the host OS with mismatched runtime versions. Tomorrow, I will review my automated backup scripts for these markdown notes to verify off-site synchronization is running smoothly.
