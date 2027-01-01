@@ -302,10 +302,29 @@
           "message": "docs: log today's notes (2)",
           "type": "journal",
           "path": "data/journal.md",
-          "source": "template"
+          "source": "template",
+          "hash": "3996b498c3a8e0640875983a11dc4259a2e1a3b1"
         }
       ],
       "weekly_summary": false
+    },
+    "2027-01-01": {
+      "planned": 3,
+      "slots": [
+        "14:12",
+        "16:36",
+        "16:41"
+      ],
+      "done": [
+        {
+          "minute": "2027-01-01T14:12",
+          "message": "docs: summarize activity for week ending dec 31",
+          "type": "weekly_summary",
+          "path": "content/weekly/2027-01-01-weekly-summary-year-end-notes-and-code-snippets.md",
+          "source": "llm"
+        }
+      ],
+      "weekly_summary": true
     }
   },
   "recent_messages": [
@@ -330,7 +349,8 @@
     "docs: add daily note",
     "docs: add learning note (2)",
     "docs: add today's fact (2)",
-    "docs: log today's notes (2)"
+    "docs: log today's notes (2)",
+    "docs: summarize activity for week ending dec 31"
   ],
   "last_run": null
 }
