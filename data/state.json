@@ -321,7 +321,15 @@
           "message": "docs: summarize activity for week ending dec 31",
           "type": "weekly_summary",
           "path": "content/weekly/2027-01-01-weekly-summary-year-end-notes-and-code-snippets.md",
-          "source": "llm"
+          "source": "llm",
+          "hash": "100b16865c90f0be0d7aeb05926fbe606dadf5cf"
+        },
+        {
+          "minute": "2027-01-01T16:36",
+          "message": "docs: refresh learning log",
+          "type": "learning",
+          "path": "content/learning/2027-01-01-name-things-for-the-next-reader.md",
+          "source": "template"
         }
       ],
       "weekly_summary": true
@@ -350,7 +358,8 @@
     "docs: add learning note (2)",
     "docs: add today's fact (2)",
     "docs: log today's notes (2)",
-    "docs: summarize activity for week ending dec 31"
+    "docs: summarize activity for week ending dec 31",
+    "docs: refresh learning log"
   ],
   "last_run": null
 }
