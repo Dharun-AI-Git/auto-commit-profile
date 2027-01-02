@@ -337,10 +337,27 @@
           "message": "docs: reflect on annual workspace audit and dotfiles cleanup",
           "type": "journal",
           "path": "data/journal.md",
-          "source": "llm"
+          "source": "llm",
+          "hash": "df761b198947f31575b13776f651fac7f4a4c285"
         }
       ],
       "weekly_summary": true
+    },
+    "2027-01-02": {
+      "planned": 1,
+      "slots": [
+        "11:23"
+      ],
+      "done": [
+        {
+          "minute": "2027-01-02T11:23",
+          "message": "docs: add today's fact (3)",
+          "type": "fact",
+          "path": "content/facts/2027-01-02-git-was-created-in-2005.md",
+          "source": "template"
+        }
+      ],
+      "weekly_summary": false
     }
   },
   "recent_messages": [
@@ -368,7 +385,8 @@
     "docs: log today's notes (2)",
     "docs: summarize activity for week ending dec 31",
     "docs: refresh learning log",
-    "docs: reflect on annual workspace audit and dotfiles cleanup"
+    "docs: reflect on annual workspace audit and dotfiles cleanup",
+    "docs: add today's fact (3)"
   ],
   "last_run": null
 }
